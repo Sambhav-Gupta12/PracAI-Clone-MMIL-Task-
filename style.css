@@ -1,0 +1,447 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+.navigation {
+    height: 75px;
+    width: 100%;
+    padding: 0px 140px;
+    background-color: rgb(16, 16, 16);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    position: sticky;
+    top: 0;
+}
+
+.name {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.name ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.name ul li {
+    list-style: none;
+}
+
+.name ul li a {
+    color: white;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 15px;
+}
+
+.name ul li a:hover {
+    text-decoration: underline;
+}
+
+.login {
+    background-color: #1FD2FF;
+    height: 32px;
+    width: 85px;
+    text-align: center;
+    line-height: 31px;
+    font-family: sans-serif;
+    font-size: 15px;
+    border-radius: 5px;
+    color: black;
+    transition: background-color 250ms ease-out;
+}
+
+.login:hover {
+    background-color: #6cdffc;
+}
+
+#hero {
+    height: 720px;
+    width: 100%;
+    background-color: #0D0D12;
+    overflow: hidden;
+}
+
+.container {
+    height: 500px;
+    width: 1280px;
+    margin: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+
+.content {
+    height: 294px;
+    width: 628px;
+}
+
+.image img {
+    height: 500px;
+    width: 628px;
+    border-radius: 20px;
+}
+
+.heading {
+    color: white;
+    height: 154px;
+    width: 628px;
+    font-family: "Baloo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    line-height: 76.8px;
+    letter-spacing: -2px;
+    font-style: normal;
+    font-size: 64px;
+}
+
+.heading span {
+    background: linear-gradient(90deg, #71DA2B, #1FD2FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.written {
+    height: 60px;
+    width: 312px;
+    font-family: sans-serif;
+    font-weight: 400;
+    size: 20px;
+    line-height: 22px;
+    color: #F2F5FCB2;
+}
+
+.below {
+    height: 40px;
+    width: 628px;
+    display: flex;
+    gap: 24px;
+}
+
+.trial {
+    width: 233px;
+    height: 40px;
+    border-radius: 8px;
+    line-height: 39px;
+    color: #0D0D12;
+    background-color: #1FD2FF;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+    transition: background-color 300ms ease-out;
+}
+
+.started {
+    width: 233px;
+    height: 40px;
+    border-radius: 8px;
+    line-height: 39px;
+    color: #0D0D12;
+    background-color: #71DA2B;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+    transition: background-color 300ms ease-out;
+}
+
+.trial:hover {
+    background-color: #6cdffc;
+}
+
+.started:hover {
+    background-color: #97f458;
+}
+
+#features {
+    width: 100%;
+    height: 1430px;
+    background-color: #0D0D12;
+}
+
+.head {
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 42px;
+    background: linear-gradient(90deg, #71DA2B, #1FD2FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.head span {
+    background: linear-gradient(90deg, #71DA2B, #1FD2FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.choose {
+    margin-top: 5px;
+    text-align: center;
+    font-family: "Baloo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 57.6px;
+    letter-spacing: -2.6px;
+    color: #F2F5FC;
+}
+
+.contains {
+    height: 1400px;
+    width: 1280px;
+    margin-top: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.first {
+    height: 400px;
+    width: 1280px;
+    display: flex;
+    align-items: center;
+    gap: 260px;
+}
+
+.right {
+    height: 128px;
+    width: 510px;
+}
+
+.personalized {
+    font-family: "Baloo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: -2px;
+    color: #71DA2B
+}
+
+.journey {
+    margin-top: 8px;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: 9pt Regular;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -0.5px;
+    color: #F2F5FCB2;
+}
+
+.left{
+    display: flex;
+    gap: 215px;
+}
+
+.third{
+    display: flex;
+    gap: 155px;
+}
+
+#courses{
+    height: 1439px;
+    width: 100%;
+    background-color: #0D0D12;
+}
+
+.course {
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 120%;
+    letter-spacing: -0.5px;
+    background: linear-gradient(90deg, #71DA2B, #1FD2FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.course span {
+    background: linear-gradient(90deg, #71DA2B, #1FD2FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.offer{
+    margin-top: 10px;
+    text-align: center;
+    font-family: "Baloo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 57.6px;
+    letter-spacing: -2.6px;
+    color: #F2F5FC;
+}
+
+.two{
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 954px;
+    width: 1280px;
+}
+
+.flex{
+    height: 429px;
+    width: 1280px;
+    background-color: #0F1A1F;
+    border: 1px solid #1C2A2E;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 110px;
+    margin-bottom: 40px;
+
+}
+
+.above{
+    height: 349px;
+    width: 570px;
+}
+
+.Below{
+    height: 228.98px;
+    width: 570px;
+}
+
+.AI{
+    height: 44px;
+    width: 570px;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 36px;
+    line-height: 43.2px;
+    letter-spacing: -0.36px;
+    color: #E4FDE1;
+}
+
+.learn{
+    height: 24px;
+    width: 570px;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:400;
+    font-style: "9pt Regular";
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #A8DADCB2;
+}
+
+.box{
+    margin-top: 20px;
+    height: 47px;
+    width: 570px;
+    display: flex;
+    gap: 28px;
+}
+
+.box1{
+    height: 47px;
+    width: 150px;
+    display: flex;
+    gap: 18px;
+}
+
+.box1 img{
+    border-radius: 100px;
+}
+
+.dur{
+    height: 47px;
+    width: 86px;
+}
+
+.duration{
+    height: 20px;
+    width: 86px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19.2px;
+    letter-spacing: 0%;
+    color: #A8DADC;
+}
+
+.time{
+    height: 24px;
+    width: 86px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #E4FDE1;
+}
+
+.View{
+    margin-top: 15px;
+    height: 54px;
+    width: 570px;
+    background-color: #71DA2B;
+    border-radius: 12px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 55px;
+    letter-spacing: 0%;
+    color: #0D0D0D;
+    text-align: center;
+    transition: background-color 300ms ease-out;
+}
+
+.View:hover{
+    background-color: #97f458;
+}
+
+.Coming{
+    background-color: #545C50;
+}
+
+.Coming:hover{
+    background-color: #545C50;
+    cursor: not-allowed;
+}
