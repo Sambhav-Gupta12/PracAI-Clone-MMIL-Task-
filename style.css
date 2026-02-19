@@ -939,3 +939,311 @@ a {
     text-align: center;
     color: #F2F5FC;
 }
+
+.hamburger {
+    display: none;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.hamburger img{
+    color: white;
+    height: 30px;
+    width: 30px;
+}
+
+@media only screen and (max-width: 768px){
+
+    .name{
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 199vw;
+        background-color: #0D0D12;
+        z-index: 999;
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 0.6s ease-out;
+    }
+
+    .name ul{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 0;
+        margin-left: 20vw;
+    }
+
+    .name ul li{
+        padding: 11px;
+        text-align: center;
+    }
+
+    .name ul li a{
+        color: white;
+
+    }
+
+    .name ul li a:hover{
+        text-decoration: underline;
+        width: 100%;
+    }
+
+    .name.show{
+        display: flex;
+        max-height: 500px;
+    }
+
+    .navigation{
+        box-sizing: border-box;
+        display: flex;
+        gap: 92px;
+        justify-content: center;
+    }
+
+    .hamburger{
+        display: block;
+    }
+    
+    #hero{
+        width: 100vw;
+    }
+
+    .container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        width: 100vw;
+        height: 72vh;
+        margin-left: 2px;
+        margin-right: 2px;
+    }
+
+    .content{
+        width: 100vw;
+        height: 30vh;
+    }
+
+    .heading{
+        width: 100vw;
+        height: 17vh;
+        font-size: 50px;
+    }
+
+    .below{
+        width: 99vw;
+    }
+
+    .trial{
+        width: 42vw;
+    }
+
+    .started{
+        width: 42vw;
+    }
+
+    .image{
+        width: 100vw;
+        height: 35vh;
+    }
+
+    .image img{
+        width: 100vw;
+        height: 35vh;
+    }
+
+    #features{
+        width: 100vw;
+    }
+
+    .contains{
+        width: 100vw;
+    }
+
+    .first{
+        width: 100vw;
+        gap: 0vw;
+    }
+
+    .first img{
+        width: 50vw;
+        height: 18vh;
+    }
+
+    .right{
+        width: 50vw;
+    }
+
+    .personalized{
+        font-size: 38px;
+    }
+
+    #courses{
+        width: 100vw;
+        height: 117vh;
+    }
+
+    .two{
+        width: 100vw;
+    }
+
+    .flex{
+        width: 100vw;
+        flex-direction: column;
+        gap: 5vw;
+        height: 40vh;
+    }
+
+    .above{
+        width: 50vw;
+    }
+
+    .Below{
+        width: 100vw;
+        height: 23vh;
+    }
+
+    .box{
+        width: 100vw;
+        gap: 4vw;
+    }
+
+    .box1{
+        width: 35vw;
+    }
+
+    .box1 img{
+        height: 4vh;
+        width: 8vw;
+    }
+    
+    .View{
+        width: 100vw;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #about{
+        width: 100vw;
+    }
+
+    .mission{
+        width: 100vw;
+        flex-direction: column;
+    }
+
+    .l{
+        width: 100vw;
+    }
+
+    .r{
+        width: 100vw;
+    }
+
+    .miss{
+        width: 100vw;
+    }
+
+    .at{
+        width: 100vw;
+    }
+
+    .r img{
+        width: 110vw;
+        height: 43vh;
+    }
+
+    #questions{
+        width: 100vw;
+    }
+
+    .FAQ{
+        width: 100vw;
+    }
+
+    .ques{
+        width: 100vw;
+    }
+
+    .q{
+        width: 100vw;
+    }
+
+    .Q{
+        width: 100vw;
+    }
+
+    .contact{
+        width: 100vw;
+    }
+
+    .still{
+        width: 100vw;
+        font-size: 22px;
+        position: relative;
+        right: 5vw;
+    }
+
+    #reviews{
+        width: 100vw;
+    }
+
+    .rect{
+        width: 100vw;
+    }
+
+    #get{
+        width: 100vw;
+        padding: 57px 0px 160px 0px;
+    }
+
+    .gs{
+        width: 100vw;
+        height: 47vh;
+    }
+
+    .logo{
+        margin-left: 30vw;
+    }
+
+    .gest{
+        width: 100vw;
+    }
+
+    .today{
+        width: 100vw;
+    }
+
+    #footer{
+        width: 100vw;
+        height: 55vh;
+    }
+
+    .pfoot{
+        width: 100vw;
+        flex-direction: column;
+        gap: 2vh;
+    }
+
+    .LEFT{
+        width: 100vw;
+    }
+
+    .RIGHT{
+        width: 100vw;
+    }
+
+}
+
+@media only screen and (max-width: 694px){
+    .align{
+        position: relative;
+        left: 20px;
+    }
+}
