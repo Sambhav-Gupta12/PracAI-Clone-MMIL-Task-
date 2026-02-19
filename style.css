@@ -10,6 +10,11 @@
 html {
     scrollbar-width: none;
     scroll-behavior: smooth;
+    /* overflow-x: hidden; */
+}
+
+body{
+    overflow-x: hidden;
 }
 
 a {
@@ -24,9 +29,9 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    position: relative;
     position: sticky;
     top: 0;
+    z-index: 1000;
 }
 
 .name {
@@ -129,7 +134,8 @@ a {
 .written {
     height: 60px;
     width: 312px;
-    font-family: sans-serif;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
     font-weight: 400;
     size: 20px;
     line-height: 22px;
@@ -956,12 +962,16 @@ a {
 
 @media only screen and (max-width: 768px){
 
+    html{
+        overflow-x: hidden;
+    }
+
     .name{
         flex-direction: column;
         position: absolute;
         top: 65px;
         left: 0;
-        width: 199vw;
+        width: 100vw;
         background-color: #0D0D12;
         z-index: 999;
         overflow: hidden;
@@ -1001,7 +1011,7 @@ a {
     .navigation{
         box-sizing: border-box;
         display: flex;
-        gap: 92px;
+        gap: 21vw;
         justify-content: center;
     }
 
@@ -1033,7 +1043,13 @@ a {
     .heading{
         width: 100vw;
         height: 17vh;
-        font-size: 50px;
+        font-size: 12vw;
+    }
+
+    .written{
+        width: 100vw;
+        font-size: 5vw;
+        line-height: 3vh;
     }
 
     .below{
@@ -1081,7 +1097,12 @@ a {
     }
 
     .personalized{
-        font-size: 38px;
+        font-size: 8vw;
+    }
+
+    .journey{
+        font-size: 5vw;
+        line-height: 4vh;
     }
 
     #courses{
@@ -1109,6 +1130,11 @@ a {
         height: 23vh;
     }
 
+    .learn{
+        width: 100vw;
+        font-size: 5vw;
+    }
+
     .box{
         width: 100vw;
         gap: 4vw;
@@ -1116,11 +1142,20 @@ a {
 
     .box1{
         width: 35vw;
+        gap: 3vw;
     }
 
     .box1 img{
         height: 4vh;
+        width: 9vw;
+    }
+
+    .dur{
         width: 8vw;
+    }
+
+    .time{
+        font-size: 3vw;
     }
     
     .View{
@@ -1136,6 +1171,7 @@ a {
     .mission{
         width: 100vw;
         flex-direction: column;
+        gap: 15vh;
     }
 
     .l{
@@ -1152,6 +1188,8 @@ a {
 
     .at{
         width: 100vw;
+        font-size: 5vw;
+        line-height: 4vh;
     }
 
     .r img{
@@ -1214,15 +1252,21 @@ a {
 
     .gest{
         width: 100vw;
+        font-size: 15vw;
     }
 
     .today{
         width: 100vw;
+        font-size: 5vw;
     }
 
     #footer{
         width: 100vw;
         height: 55vh;
+    }
+
+    .Links{
+        margin-right: 22vw;
     }
 
     .pfoot{
@@ -1233,6 +1277,7 @@ a {
 
     .LEFT{
         width: 100vw;
+        gap: 5vw;
     }
 
     .RIGHT{
